@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiny Garden Toy · Dancing Virtual Plant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scene">
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+    <div class="bg-orb orb-c"></div>
+
+    <div class="card">
+      <header>
+        <p class="eyebrow">Tiny Garden Toy</p>
+        <h1>Dancing Virtual Plant</h1>
+        <p class="subtitle">Water to grow. Play music to keep it grooving.</p>
+      </header>
+
+      <main class="plant-area">
+        <div class="sparkle" aria-hidden="true"></div>
+        <div id="plantWrapper" class="plant-wrapper">
+          <div id="plant" class="plant">
+            <div class="stem"></div>
+            <div class="leaf leaf-left"></div>
+            <div class="leaf leaf-right"></div>
+            <div class="bud"></div>
+            <div class="pot">
+              <div class="pot-top"></div>
+              <div class="pot-body"></div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <section class="controls">
+        <button id="waterBtn" class="btn primary" type="button">💧 Water Plant</button>
+        <button id="playBtn" class="btn ghost" type="button">▶ Play Music</button>
+      </section>
+
+      <p id="status" class="status">Ready to grow and dance.</p>
+    </div>
+  </div>
+
+  <audio id="music" preload="auto" playsinline
+    src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
